@@ -9,7 +9,7 @@ form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
   submitBtn.disabled = true;
-  submitBtn.textContent = 'Submitting...';
+  submitBtn.textContent = 'Sending...';
   statusMessage.textContent = '';
   statusMessage.className = 'status-message';
 
